@@ -1,50 +1,67 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+
+# Almia Project Constitution
+
+
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### I. Code Quality
+All code MUST adhere to strict style guides, be self-documenting, and undergo peer review before merging. Code must be modular, maintainable, and avoid duplication. Linting and static analysis are mandatory for all commits.
+Rationale: High code quality reduces defects, improves maintainability, and accelerates onboarding.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### II. Testing Standards
+All features MUST be covered by automated tests (unit, integration, and end-to-end as appropriate). No code is merged without passing tests and code coverage must not decrease. Test failures block deployment.
+Rationale: Rigorous testing ensures reliability, prevents regressions, and builds user trust.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### III. User Experience Consistency
+User interfaces MUST be consistent, accessible, and intuitive. All user-facing changes require UX review. Accessibility standards (WCAG 2.1 AA or higher) are mandatory. User feedback is actively solicited and incorporated.
+Rationale: Consistent UX increases usability, reduces errors, and ensures inclusivity.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### IV. Performance Requirements
+All features MUST meet defined performance benchmarks. Performance regressions are not permitted. Profiling and monitoring are required for critical paths. Optimization must not compromise code clarity or security.
+Rationale: Performance standards ensure scalability and a responsive user experience.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+
+### V. Security and Privacy
+Sensitive data MUST be protected by design. All access is authorized, logged, and auditable. Security reviews are required for all releases. Privacy-by-design is enforced throughout the lifecycle.
+Rationale: Security and privacy are foundational for user trust and regulatory compliance.
+
+
+## Non-Functional Requirements
+
+- The system MUST be highly available (99.9% uptime target).
+- All deployments are automated and reproducible.
+- Audit logs are immutable and retained for at least 1 year.
+- All third-party dependencies are reviewed for licensing and security.
+
+
+## Development Workflow
+
+- All changes are made via pull requests and require at least one approving review.
+- CI/CD pipelines enforce linting, testing, and security checks.
+- Releases follow semantic versioning and require changelog updates.
+
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+- This constitution supersedes all other project practices.
+- Amendments require documentation, team approval, and a migration plan if breaking.
+- All PRs and reviews must verify compliance with these principles.
+- Complexity must be justified and documented.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+
+<!--
+Sync Impact Report
+Version change: 0.0.0 → 1.0.0
+Modified principles: All (template → concrete)
+Added sections: Security and Privacy, Non-Functional Requirements, Development Workflow
+Removed sections: None
+Templates requiring updates: ✅ plan-template.md, ✅ spec-template.md, ✅ tasks-template.md, ✅ git/README.md
+Follow-up TODOs: TODO(RATIFICATION_DATE): Confirm original ratification date with project owner
+-->
+
+**Version**: 1.0.0 | **Ratified**: TODO(RATIFICATION_DATE): Confirm original ratification date with project owner | **Last Amended**: 2026-05-12
